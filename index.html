@@ -52,10 +52,22 @@
         "Power Platform",
         "Microsoft Entra ID",
         "Adobe Sign",
-        "Document management"
+        "Document management",
+        "Project management"
       ],
       "sameAs": [
         "https://www.linkedin.com/in/florianzimmermann2"
+      ],
+      "hasCredential": [
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "Project Management Professional (PMP)",
+          "credentialCategory": "certification",
+          "recognizedBy": {
+            "@type": "Organization",
+            "name": "Project Management Institute"
+          }
+        }
       ]
     },
     {
@@ -122,13 +134,13 @@
     <span class="job-title">Freelance Microsoft 365 Consultant</span>
     <span class="email">I plan and run Microsoft 365 rollouts, Teams governance and document workflows for enterprises in the DACH region.</span>
     <span class="availability-badge">Available from February 2027</span>
-    <span class="hero-meta">Remote or hybrid, based in Stuttgart</span>
+    <span class="hero-meta">Remote or hybrid, based in Stuttgart · PMP® certified</span>
 
     <div class="hero-actions">
       <a class="btn secondary" href="./Assets/Documents/Florian%20Zimmermann%20-%20Portfolio%20EN.pdf" download>
         <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 20h16"/></svg>Download CV (PDF)
       </a>
-      <a class="btn primary" href="https://calendly.com/florian-christof/30min?hide_event_type_details=1" data-calendly target="_blank" rel="noopener noreferrer">
+      <a class="btn primary" href="https://calendly.com/florian-zimmermann-m365cloud/30min?hide_event_type_details=1" data-calendly target="_blank" rel="noopener noreferrer">
         <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Book a 30-minute call
       </a>
       <a class="btn linkedin" href="https://www.linkedin.com/in/florianzimmermann2" target="_blank" rel="noopener noreferrer">
@@ -303,12 +315,48 @@
   </section>
 </div>
 
+<!-- Certifications -->
+<div class="container" id="certifications">
+  <h2 class="section-title">Certifications</h2>
+  <ul class="cert-list">
+    <li class="list-card">
+      <span class="exp">2026</span>
+      <div>
+        <h3>Project Management Professional (PMP)®</h3>
+        <span>Project Management Institute · valid until Jan 2029</span>
+      </div>
+    </li>
+    <li class="list-card">
+      <span class="exp">2022</span>
+      <div>
+        <h3>Microsoft Certified: Azure Solutions Architect Expert</h3>
+        <span>Microsoft · valid Feb 2022 – Mar 2025</span>
+      </div>
+    </li>
+    <li class="list-card">
+      <span class="exp">2021</span>
+      <div>
+        <h3>Microsoft 365 Certified: Enterprise Administrator Expert</h3>
+        <span>Microsoft · valid Jan 2021 – Aug 2025</span>
+      </div>
+    </li>
+    <li class="list-card">
+      <span class="exp">2021</span>
+      <div>
+        <h3>Microsoft 365 Certified: Security Administrator Associate</h3>
+        <span>Microsoft · valid Jan 2021 – Aug 2025</span>
+      </div>
+    </li>
+  </ul>
+  <p>Microsoft exams passed: AZ-303 and AZ-304 (Azure architecture), MS-100 and MS-101 (Microsoft 365), Exam 339 (SharePoint Server 2016).</p>
+</div>
+
 <!-- Schedule a meeting: Calendly is loaded only after a click -->
 <div class="container" id="meeting">
   <h2 class="section-title">Schedule a meeting</h2>
   <p>Book a 30-minute call to discuss your Microsoft 365 project.</p>
   <p>
-    <a class="btn primary" href="https://calendly.com/florian-christof/30min?hide_event_type_details=1" data-calendly target="_blank" rel="noopener noreferrer">
+    <a class="btn primary" href="https://calendly.com/florian-zimmermann-m365cloud/30min?hide_event_type_details=1" data-calendly target="_blank" rel="noopener noreferrer">
       <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Book a time slot
     </a>
   </p>
@@ -331,7 +379,7 @@
 <script>
   // Calendly popup, loaded on demand (no third-party code on page load)
   (function () {
-    var CAL_URL = "https://calendly.com/florian-christof/30min?hide_event_type_details=1";
+    var CAL_URL = "https://calendly.com/florian-zimmermann-m365cloud/30min?hide_event_type_details=1";
     var loading = null;
 
     function loadCalendly() {
