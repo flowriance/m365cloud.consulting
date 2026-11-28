@@ -6,7 +6,7 @@ import json, pathlib, re, sys, urllib.parse, xml.etree.ElementTree as ET
 from html.parser import HTMLParser
 
 ROOT = pathlib.Path(".").resolve()
-STRICT = ["index.html", "404.html"]            # volle Regeln
+STRICT = ["index.html", "de/index.html", "404.html"]            # volle Regeln
 LEGAL = sorted(str(p) for p in pathlib.Path("Assets/Sites").glob("*.html"))
 SITE = "https://www.m365cloud.consulting"
 errors, warns = [], []
