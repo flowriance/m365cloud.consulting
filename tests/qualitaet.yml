@@ -1,0 +1,68 @@
+# ACHTUNG: GitHub-Actions-Datei. Prueft jede Aenderung automatisch (Regeln, HTML, Lighthouse).
+# Laeuft nur lesend (contents: read), nutzt keine Secrets und veroeffentlicht nichts.
+# Diese Datei muss nach .github/workflows/qualitaet.yml verschoben werden, damit sie laeuft.
+name: Qualitaet
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  regeln:
+    name: Projektregeln
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Regeln pruefen (ein H1, keine externen Ressourcen, Links, Bilder, Sitemap)
+        run: python3 -I tests/check_rules.py
+
+  html:
+    name: HTML-Validierung
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-save --no-audit --no-fund vnu-jar@26.11.28
+      - name: Startseite und 404 (muessen fehlerfrei sein)
+        run: java -jar node_modules/vnu-jar/build/dist/vnu.jar --errors-only index.html 404.html
+      - name: Rechtsseiten (nur Hinweis, blockiert nicht)
+        continue-on-error: true
+        run: java -jar node_modules/vnu-jar/build/dist/vnu.jar --errors-only Assets/Sites/*.html
+
+  lighthouse:
+    name: Lighthouse (Mobil und Desktop)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-save --no-audit --no-fund lighthouse@12.8.2
+      - name: Seite lokal ausliefern
+        run: |
+          python3 -m http.server 8123 >/dev/null 2>&1 &
+          for i in $(seq 1 20); do curl -fs http://localhost:8123/ >/dev/null && break; sleep 1; done
+      - name: Messen
+        run: |
+          mkdir -p lh
+          FLAGS="--headless=new --no-sandbox"
+          npx lighthouse http://localhost:8123/ --chrome-flags="$FLAGS" --quiet \
+            --output=json --output=html --output-path=lh/mobil
+          npx lighthouse http://localhost:8123/ --preset=desktop --chrome-flags="$FLAGS" --quiet \
+            --output=json --output=html --output-path=lh/desktop
+      - name: Mit Messstand vergleichen
+        run: python3 -I tests/lighthouse_assert.py lh/mobil.report.json lh/desktop.report.json
+      - name: Berichte bereitstellen
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: lighthouse-berichte
+          path: lh/*.report.html
+          if-no-files-found: ignore
