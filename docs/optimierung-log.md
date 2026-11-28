@@ -4,11 +4,13 @@ Neueste Version oben. Ältere Läufe je eine Zeile.
 
 ```
 LAUF 4 – 2026-11-28
-PRs: #12 cv-enbw gemergt (Auto-Merge); Florian hat Assets/Documents/Florian-Zimmermann-CV-EN.pdf und -Lebenslauf-DE.pdf hochgeladen (Prüfsumme = gelieferte Dateien)
+PRs: #12 cv-enbw gemergt; #13 aufraeumen-jahre gemergt (Auto-Merge)
 Erledigt:
 - EN-Button "Download CV (PDF)" -> Florian-Zimmermann-CV-EN.pdf; DE-Button "Lebenslauf (PDF)" -> Florian-Zimmermann-Lebenslauf-DE.pdf
 - EnBW-Text (EN/DE) korrigiert: Betrieb eSignature-Service (Adobe Sign, D-Trust sign-me), ShareFlex-Einführung, Abstimmung mit Portal Systems
 - JSON-LD knowsAbout: ShareFlex
+- Altes "Florian Zimmermann - Portfolio EN.pdf" gelöscht (Freigabe Florian)
+- Qualifikationen: + 5 Jahre Beratung, + 8 Jahre IT-Entwicklung (Florian bestätigt)
 Messwerte lokal (Lighthouse 12.8.2): mobil 100/100/100/100, desktop 100/100/100/100, TBT 0, CLS 0
 Seitenumfang: 6 Abschnitte, 3 Hero-Buttons (unverändert)
 Entscheidungen, die weiter gelten:
@@ -20,15 +22,14 @@ Entscheidungen, die weiter gelten:
 - Timeline vertikal, neueste zuerst; Sprachlink statt Weiche; EN = x-default; EN/DE synchron
 Verworfen: Calendly-Popup/Inline-Widget; Hover-Timeline; Sprachumleitung; abgelaufene Zertifikate ohne Datum
 Offene [NEED]:
-- N8 Altes "Assets/Documents/Florian Zimmermann - Portfolio EN.pdf" wird nicht mehr verlinkt: löschen? (Freigabe nötig) – offen
 - N5 Microsoft-Zertifikate erneuern? – offen
-- N9 Qualifikationen "+4/+7 Jahre" veraltet (alter CV 06/2025: 5+/8+); aktuelle Werte von Florian – offen
-Neue Fakten von Florian (Lauf 3/4): EnBW = Betrieb eSignature (Adobe Sign + D-Trust sign-me), Einführung ShareFlex (Portal Systems); BR nur M365; MHP-Intranetprojekt bei Hausgerätehersteller (Name nicht nennen); Englisch verhandlungssicher
+- N10 CV.odp im Repo-Root (alter CV mit altem Namen, vermutlich Telefonnummer) entfernen? – nicht gefragt, Vorschlag
+Neue Fakten von Florian (Lauf 3/4): EnBW = Betrieb eSignature (Adobe Sign + D-Trust sign-me), Einführung ShareFlex (Portal Systems); BR nur M365; MHP-Intranetprojekt bei Hausgerätehersteller (Name nicht nennen); Englisch verhandlungssicher; 5+ Jahre Beratung, 8+ Jahre IT-Entwicklung
 Fallstricke: Connector schreibt keine Binärdateien/Workflows (PDF lädt Florian hoch); Calendly aus Arbeitsumgebung gesperrt
 Top-3-Backlog nächster Lauf:
-1. Nach Antwort N8: altes Portfolio-PDF entfernen; nach N9: Qualifikationsjahre aktualisieren
-2. Inline-CSS (Sprachlink, Footer) nach main.css; Impressum 5x H1 ordnen
-3. OG-Bild 1200x630 (EN/DE); danach Ruhelauf
+1. Inline-CSS (Sprachlink, Footer) nach main.css; Impressum 5x H1 ordnen
+2. OG-Bild 1200x630 (EN/DE)
+3. Danach Ruhelauf
 ```
 
 LAUF 3 – 2026-11-28: #10 Calendly als Link statt Popup (Flackern), Zertifikatsdaten laut Verlängerungen, CV DE/EN als Docs + PDFs.
