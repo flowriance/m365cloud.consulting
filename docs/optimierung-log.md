@@ -23,7 +23,7 @@ Entscheidungen, die weiter gelten:
 Verworfen: Calendly-Popup/Inline-Widget; Hover-Timeline; Sprachumleitung; abgelaufene Zertifikate ohne Datum
 Offene [NEED]:
 - N5 Microsoft-Zertifikate erneuern? – offen
-- N10 CV.odp im Repo-Root (alter CV mit altem Namen, vermutlich Telefonnummer) entfernen? – nicht gefragt, Vorschlag
+- N10 CV.odp im Repo-Root (alte CV-Vorlage, nicht verlinkt; alter Name nur in den Metadaten, keine Telefonnummer) entfernen? – Vorschlag
 Neue Fakten von Florian (Lauf 3/4): EnBW = Betrieb eSignature (Adobe Sign + D-Trust sign-me), Einführung ShareFlex (Portal Systems); BR nur M365; MHP-Intranetprojekt bei Hausgerätehersteller (Name nicht nennen); Englisch verhandlungssicher; 5+ Jahre Beratung, 8+ Jahre IT-Entwicklung
 Fallstricke: Connector schreibt keine Binärdateien/Workflows (PDF lädt Florian hoch); Calendly aus Arbeitsumgebung gesperrt
 Top-3-Backlog nächster Lauf:
