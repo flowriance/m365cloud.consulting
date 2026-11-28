@@ -15,6 +15,7 @@
 <!-- One merged stylesheet (reset + base + tablet + phone) -->
 <link rel="stylesheet" href="/Assets/Styles/main.css">
 <link type="image/png" href="/Assets/Pictures/Logo/LogoFavicon.png" rel="icon">
+<style>.skip-link{position:absolute;left:-9999px;top:8px;z-index:1000;padding:8px 16px;background:#fff;color:#13343b;border:2px solid #1a6873;border-radius:8px}.skip-link:focus{left:8px}</style>
 
 <!-- Social cards -->
 <meta property="og:title" content="Florian Zimmermann – Microsoft 365 Consultant">
@@ -24,30 +25,83 @@
 <meta property="og:image" content="https://www.m365cloud.consulting/Assets/Pictures/Profile/Profile_picture.jpg">
 <meta name="twitter:card" content="summary_large_image">
 
-<!-- JSON-LD: Person -->
+<!-- JSON-LD: Person and ProfessionalService -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Florian Zimmermann",
-  "jobTitle": "Microsoft 365 & Digital Workplace Consultant",
-  "url": "https://www.m365cloud.consulting/",
-  "image": "https://www.m365cloud.consulting/Assets/Pictures/Profile/Profile_picture.jpg",
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Stuttgart",
-    "addressCountry": "DE"
-  },
-  "knowsAbout": ["Microsoft 365", "SharePoint Online", "Microsoft Teams", "Power Platform", "Microsoft Entra ID", "Adobe Sign", "Document management"],
-  "sameAs": [
-    "https://www.linkedin.com/in/florianzimmermann2"
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://www.m365cloud.consulting/#person",
+      "name": "Florian Zimmermann",
+      "jobTitle": "Microsoft 365 & Digital Workplace Consultant",
+      "url": "https://www.m365cloud.consulting/",
+      "image": "https://www.m365cloud.consulting/Assets/Pictures/Profile/Profile_picture.jpg",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Stuttgart",
+        "addressCountry": "DE"
+      },
+      "knowsAbout": [
+        "Microsoft 365",
+        "SharePoint Online",
+        "Microsoft Teams",
+        "Power Platform",
+        "Microsoft Entra ID",
+        "Adobe Sign",
+        "Document management"
+      ],
+      "sameAs": [
+        "https://www.linkedin.com/in/florianzimmermann2"
+      ]
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://www.m365cloud.consulting/#service",
+      "name": "Florian Zimmermann – Microsoft 365 Consulting",
+      "url": "https://www.m365cloud.consulting/",
+      "image": "https://www.m365cloud.consulting/Assets/Pictures/Profile/Profile_picture.jpg",
+      "description": "Freelance Microsoft 365 consulting: rollouts, Teams governance, document management and eSignature for enterprises in the DACH region.",
+      "provider": {
+        "@id": "https://www.m365cloud.consulting/#person"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Stuttgart",
+        "addressCountry": "DE"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Germany"
+        },
+        {
+          "@type": "Country",
+          "name": "Austria"
+        },
+        {
+          "@type": "Country",
+          "name": "Switzerland"
+        }
+      ],
+      "serviceType": [
+        "Modern workplace and intranet",
+        "Document management and compliance",
+        "Business apps and automation",
+        "Microsoft 365 rollout and migration",
+        "Identity and security",
+        "Tool evaluation"
+      ]
+    }
   ]
 }
 </script>
 </head>
 <body>
 
-<main>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<main id="main">
 
 <!-- Main hero / profile -->
 <div class="container" id="profile">
