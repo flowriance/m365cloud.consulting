@@ -3,46 +3,34 @@
 Neueste Version oben. Ältere Läufe je eine Zeile.
 
 ```
-LAUF 3 – 2026-11-28
-PRs: #10 calendly-link gemergt (Auto-Merge)
+LAUF 4 – 2026-11-28
+PRs: #12 cv-enbw gemergt (Auto-Merge); Florian hat Assets/Documents/Florian-Zimmermann-CV-EN.pdf und -Lebenslauf-DE.pdf hochgeladen (Prüfsumme = gelieferte Dateien)
 Erledigt:
-- Calendly-Popup flackerte (inneres Scrollen im eingebetteten Fenster) -> Popup-Skript entfernt, Buttons öffnen calendly.com im neuen Tab
-- Kein Drittanbieter-Code mehr auf der Seite; Datenschutz-Abschnitt Calendly angepasst
-- Zertifikatsdaten korrigiert laut Verlängerungsbestätigungen: Azure Solutions Architect Expert bis 02/2026, M365 Administrator Expert bis 08/2026
-- Neuer CV als Docs-Entwurf (DE + EN), ATS-tauglich, ohne Telefonnummer
-Messwerte lokal (Lighthouse 12.8.2), / und /de/: mobil 100/100/100/100, desktop 100/100/100/100, TBT 0, CLS 0
+- EN-Button "Download CV (PDF)" -> Florian-Zimmermann-CV-EN.pdf; DE-Button "Lebenslauf (PDF)" -> Florian-Zimmermann-Lebenslauf-DE.pdf
+- EnBW-Text (EN/DE) korrigiert: Betrieb eSignature-Service (Adobe Sign, D-Trust sign-me), ShareFlex-Einführung, Abstimmung mit Portal Systems
+- JSON-LD knowsAbout: ShareFlex
+Messwerte lokal (Lighthouse 12.8.2): mobil 100/100/100/100, desktop 100/100/100/100, TBT 0, CLS 0
 Seitenumfang: 6 Abschnitte, 3 Hero-Buttons (unverändert)
 Entscheidungen, die weiter gelten:
-- Calendly nur als Link (neuer Tab, sr-only-Hinweis), kein Popup, kein Skript
-- Timeline vertikal, neueste zuerst; keine Hover-only-Inhalte; keine Endlos-Animationen
-- Hero-Reihenfolge: Gespräch (primär), CV, LinkedIn; DE-Buttons kurz
-- Sprachlink statt Sprachweiche; EN = x-default; EN und DE synchron halten
-- Zertifikate ehrlich mit Gültigkeitszeitraum; hasCredential nur für Gültiges (PMP)
-- Telefonnummer nicht veröffentlichen, auch nicht im CV
-- Inline-CSS (Sprachlink, Footer) beim nächsten main.css-Paket nach main.css
-Verworfen (nicht erneut vorschlagen):
-- Horizontale Timeline mit Hover-Popups; automatische Sprachumleitung
-- Abgelaufene Zertifikate weglassen oder ohne Datum zeigen
-- Calendly-Popup/Inline-Widget (Flackern, Drittanbieter-Code)
+- CV je Sprache: DE mit Foto, EN ohne Foto; PDFs je 2 Seiten, Metadaten Autor/Creator/Producer = Florian Zimmermann, keine Werkzeugspuren
+- Docs-CV = Langfassung, PDF = 2-Seiten-Fassung
+- Calendly nur als Link (neuer Tab), kein Popup, kein Skript
+- Kundennamen nur mit Freigabe (Hausgerätehersteller anonym)
+- Zertifikate ehrlich mit Gültigkeitszeitraum; Telefonnummer nirgends veröffentlichen
+- Timeline vertikal, neueste zuerst; Sprachlink statt Weiche; EN = x-default; EN/DE synchron
+Verworfen: Calendly-Popup/Inline-Widget; Hover-Timeline; Sprachumleitung; abgelaufene Zertifikate ohne Datum
 Offene [NEED]:
-- N2 CV: Entwürfe DE/EN liegen als Docs vor; Freigabe durch Florian, dann PDF exportieren und Assets/Documents ersetzen – offen
-- N5 Microsoft-Zertifikate erneuern geplant? – offen
-- N6 Englischniveau im CV ("verhandlungssicher") bestätigen – offen
-Neue Fakten von Florian (Lauf 3, aus seinen Dateien):
-- Verlängerungen: Azure Solutions Architect Expert bis 28.02.2026; M365 Administrator Expert bis 23.08.2026
-- Projektreferenz BR (Projektleitung M365): "sehr gut" bis "gut", Folgeauftrag beim BR
-- MHP: 10/2019 – 02/2023, zuletzt Senior Consultant; Zertifikatsnachweise auf Geburtsnamen Christof
-Fallstricke:
-- GitHub-Connector schreibt keine Workflow-Dateien und keine Binärdateien (PDF muss Florian hochladen)
-- git push aus der Sitzung nicht möglich; Schreiben nur über Connector; Prüfsumme nach Push vergleichen
-- Calendly ist aus der Arbeitsumgebung gesperrt; Test nur im Browser von Florian
-Korrektur offen (Florian, Kommentar im CV 2026-11-28): EnBW = Betrieb des eSignature-Services (Adobe Sign war schon eingeführt) + Einführung ShareFlex (Portal Systems) in mehreren Abteilungen (Datenmigration, Metadaten, Stammdatenlisten); KEIN eigener Aufbau eines SharePoint-DMS -> EnBW-Text auf / und /de/ anpassen
+- N8 Altes "Assets/Documents/Florian Zimmermann - Portfolio EN.pdf" wird nicht mehr verlinkt: löschen? (Freigabe nötig) – offen
+- N5 Microsoft-Zertifikate erneuern? – offen
+- N9 Qualifikationen "+4/+7 Jahre" veraltet (alter CV 06/2025: 5+/8+); aktuelle Werte von Florian – offen
+Neue Fakten von Florian (Lauf 3/4): EnBW = Betrieb eSignature (Adobe Sign + D-Trust sign-me), Einführung ShareFlex (Portal Systems); BR nur M365; MHP-Intranetprojekt bei Hausgerätehersteller (Name nicht nennen); Englisch verhandlungssicher
+Fallstricke: Connector schreibt keine Binärdateien/Workflows (PDF lädt Florian hoch); Calendly aus Arbeitsumgebung gesperrt
 Top-3-Backlog nächster Lauf:
-0. EnBW-Text auf Website korrigieren (siehe oben), vor allem anderen
-1. Nach CV-Freigabe: PDF (DE + EN) in Assets/Documents, Hero-Link je Sprache anpassen
-2. Qualifikationen "+4/+7 Jahre" aktualisieren (seit 2019 = 7+ Jahre Beratung) passend zum neuen CV
-3. Inline-CSS nach main.css; OG-Bild 1200x630; danach Ruhelauf
+1. Nach Antwort N8: altes Portfolio-PDF entfernen; nach N9: Qualifikationsjahre aktualisieren
+2. Inline-CSS (Sprachlink, Footer) nach main.css; Impressum 5x H1 ordnen
+3. OG-Bild 1200x630 (EN/DE); danach Ruhelauf
 ```
 
+LAUF 3 – 2026-11-28: #10 Calendly als Link statt Popup (Flackern), Zertifikatsdaten laut Verlängerungen, CV DE/EN als Docs + PDFs.
 LAUF 2 – 2026-11-28: #8 Telefonnummer entfernt, Aufsichtsbehörde aktualisiert; #9 Zertifizierungen, PMP im Hero, neue Calendly-URL.
 LAUF 1 – 2026-11-28: #6 Timeline vertikal/neueste zuerst, Entra ID; #7 /de/ mit hreflang, Sprachlink, Footer-Überlauf 360 px behoben. Lighthouse 100/100/100/100.
