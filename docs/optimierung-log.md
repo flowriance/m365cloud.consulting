@@ -36,7 +36,9 @@ Fallstricke:
 - GitHub-Connector schreibt keine Workflow-Dateien und keine Binärdateien (PDF muss Florian hochladen)
 - git push aus der Sitzung nicht möglich; Schreiben nur über Connector; Prüfsumme nach Push vergleichen
 - Calendly ist aus der Arbeitsumgebung gesperrt; Test nur im Browser von Florian
+Korrektur offen (Florian, Kommentar im CV 2026-11-28): EnBW = Betrieb des eSignature-Services (Adobe Sign war schon eingeführt) + Einführung ShareFlex (Portal Systems) in mehreren Abteilungen (Datenmigration, Metadaten, Stammdatenlisten); KEIN eigener Aufbau eines SharePoint-DMS -> EnBW-Text auf / und /de/ anpassen
 Top-3-Backlog nächster Lauf:
+0. EnBW-Text auf Website korrigieren (siehe oben), vor allem anderen
 1. Nach CV-Freigabe: PDF (DE + EN) in Assets/Documents, Hero-Link je Sprache anpassen
 2. Qualifikationen "+4/+7 Jahre" aktualisieren (seit 2019 = 7+ Jahre Beratung) passend zum neuen CV
 3. Inline-CSS nach main.css; OG-Bild 1200x630; danach Ruhelauf
