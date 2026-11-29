@@ -24,14 +24,14 @@ Offene [NEED]:
   M365 Administrator Expert aktiv 08/2021 – 08/2027 (Microsoft stellt Zertifizierung am 30.11.2026 ein);
   Azure Solutions Architect Expert abgelaufen 02/2022 – 02/2026; Security Administrator Associate
   abgelaufen 08/2021 – 08/2025 (von Microsoft eingestellt)
-- N17 Neue CV-PDFs hochladen (Florian; Connector schreibt keine Binärdateien) – offen
+- N17 Neue CV-PDFs hochgeladen (Florian, 29.11.) – erledigt; live SHA1 EN d58e83eb…, DE a3e5c389… = erzeugte Dateien
 - N15 Datenschutz kürzen – Ja (Florian) -> #20: Cookie-Teil = Kurztext § 25 TDDDG, Telefon/Formulare raus,
   Kommunikation nur E-Mail, Meta-Description; 49 -> 38 KB; Lighthouse 100/100/100/100
 - N16 Webhosting-Punkt "Anonyme Auswertung des Zugriffsverhaltens" – Ja (Florian) -> gestrichen (#21)
 Fallstricke: Connector kann keine Branches löschen und keine Binärdateien schreiben; rubygems gesperrt -> live prüfen;
   Datenschutz.html ~38 KB nur gebündelt pushen
 Top-3-Backlog nächster Lauf:
-1. Nach Upload N17: CV-PDF-Prüfsummen live prüfen
+1. Ab 09/2027: M365 Administrator Expert zu "abgelaufen", aus hasCredential nehmen
 2. OG-Bild 1200x630, falls Florian eines hochlädt
 3. Sonst Ruhelauf; nächster Lauf frühestens nach neuen Fakten (Referenzen, Selbstständigkeit)
 ```
