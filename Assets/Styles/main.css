@@ -709,11 +709,6 @@ h1.name {
 }
 
 /* Shared sections */
-#technologies {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0 var(--space-32);
-}
 
 .sections {
   flex: 1 1 320px;
@@ -972,6 +967,21 @@ ol.timeline li .description p.org {
   color: var(--color-text-secondary);
 }
 ol.timeline li .description p:last-of-type {
+  margin-bottom: 0;
+}
+/* Bullet points inside an experience card (override the timeline item styles) */
+ol.timeline li .description ul.exp-points {
+  list-style: disc;
+  margin: 0;
+  padding-left: 1.2em;
+}
+ol.timeline li .description ul.exp-points li {
+  position: static;
+  margin: 0 0 var(--space-4) 0;
+  font-size: var(--font-size-md);
+  line-height: 1.6;
+}
+ol.timeline li .description ul.exp-points li:last-child {
   margin-bottom: 0;
 }
 /* Current role: highlighted by colour and label */
