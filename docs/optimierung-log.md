@@ -4,7 +4,7 @@ Neueste Version oben. Ältere Läufe je eine Zeile.
 
 ```
 LAUF 7 – 2026-11-29 – Design-Feinschliff (Auftrag Florian)
-PRs: #24 design-feinschliff, #25 abschluss-footer gemergt; keine offenen PRs
+PRs: #24 design-feinschliff, #25 abschluss-footer, #26 zertifikat-badges gemergt; keine offenen PRs
 Erledigt (#24 nur main.css; #25 main.css + Termin/Footer-Markup EN/DE):
 - Leistungs-Kacheln ohne Hover/Zeiger (wirkten klickbar); Raster mit gleich hohen Kacheln, Text volle Breite
 - Alle Abschnitte bündig an derselben linken Kante (Qualifikationen/Technologien vorher 10 px versetzt)
@@ -14,12 +14,15 @@ Erledigt (#24 nur main.css; #25 main.css + Termin/Footer-Markup EN/DE):
 - Mobil: Inhalte linksbündig statt zentriert, Logo neben Titel, Firmenzeile kleiner als Rollentitel
 - #25: Termin-Abschnitt als leicht getöntes Abschluss-Panel (+ Verfügbarkeit, E-Mail-Alternative, Link teal-700 5,88:1);
   Footer einzeilig: Name/Rolle/Ort links, E-Mail · LinkedIn · Datenschutz · Impressum rechts, mobil gestapelt
+- #26: offizielle Badges (Credly-PNG von Florian -> WebP 128 px, je ~6 KB, Assets/Pictures/Badges/) statt Jahreszahl;
+  abgelaufene in Graustufen + Hinweis "expired/abgelaufen" (4,94:1); Badges dekorativ (alt="")
 Messwerte: /, /de/, Impressum, Datenschutz mobil + desktop 100/100/100/100, TBT 0 (Ausreißer = Messrauschen)
 check_rules 0/0; CSS valide; 390/1280 px ohne Querscroll
 Umfang: 6 Abschnitte, 3 Hero-Buttons (unverändert)
 Gilt weiter:
 - Nicht klickbare Elemente ohne Hover-Effekt; genau ein farbiger Primär-Button je Bildschirm
 - Alle Abschnitte gleiche Breite und linke Kante; Inhalte linksbündig (Ausnahme: Hero)
+- Zertifikats-Badges nur lokal (kein Credly-Einbau); abgelaufene grau mit Hinweis
 - Zertifikatsdaten nur aus Microsoft Learn; aktive zuerst; hasCredential nur gültige
 - Inline-CSS bleibt im <head>; interne Dateien nie ausliefern; Log bleibt im Repo
 - CV DE mit Foto/EN ohne; Calendly nur Link; keine Kundennamen; keine Telefonnummer

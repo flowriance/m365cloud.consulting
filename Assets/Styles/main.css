@@ -1276,6 +1276,44 @@ ol.timeline li.timeline-current .description strong {
   color: var(--color-text-secondary);
 }
 
+/* Certifications: official badges; expired ones in grey with a visible label */
+.cert-item {
+  align-items: center;
+  margin: var(--space-24) 0;
+}
+.cert-badge {
+  flex: 0 0 64px;
+  width: 64px;
+  height: 64px;
+}
+.cert-expired .cert-badge {
+  filter: grayscale(1);
+  opacity: 0.55;
+}
+.list-card div .cert-status {
+  display: inline-block;
+  margin-left: var(--space-6);
+  padding: 0 var(--space-8);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-full);
+  background-color: var(--color-gray-200);
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-sm);
+  line-height: 20px;
+  white-space: nowrap;
+}
+@media screen and (max-width: 450px) {
+  .cert-item {
+    flex-wrap: nowrap;
+    align-items: flex-start;
+  }
+  .cert-badge {
+    flex-basis: 48px;
+    width: 48px;
+    height: 48px;
+  }
+}
+
 /* Meeting section: closing call to action in a lightly tinted panel */
 .cta-panel {
   background-color: rgba(var(--color-teal-500-rgb), 0.05);
