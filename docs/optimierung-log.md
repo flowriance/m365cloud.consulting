@@ -19,10 +19,10 @@ Entscheidungen, die weiter gelten:
 - Zertifikate mit Gültigkeitszeitraum; Timeline neueste zuerst; EN = x-default; EN/DE synchron
 Verworfen: Calendly-Popup/Widget; Hover-Timeline; Sprachumleitung; Rechtstexte inhaltlich selbst umschreiben
 Offene [NEED]:
-- N5 Microsoft-Zertifikate erneuern? – offen
-- N11 Repo öffentlich? Falls ja, ist der Log auf github.com weiter lesbar – Repo privat schalten oder Log auslagern?
-- N12 Impressum-Satz "Zugriffsdaten ... zu statistischen Zwecken ausgewertet" stimmt bei GitHub Pages nicht (keine eigene Statistik) – Streichung prüfen lassen
-- N13 patch_datenschutz.py, wrap_legal.py und alte gemergte Remote-Branches löschen? – Vorschlag
+- N5 Microsoft-Zertifikate: Florian erneuert sie -> nach Bestätigung Daten auf EN/DE, JSON-LD und CV anpassen
+- N14 Alte Branches löschen (Florian, GitHub-Oberfläche; Connector kann keine Branches löschen) – freigegeben
+Nachtrag 29.11. (#18): Impressum-Satz "statistische Auswertung" gestrichen (N12, Freigabe);
+  patch_datenschutz.py + wrap_legal.py gelöscht (N13, Freigabe); Log bleibt im öffentlichen Repo (N11: Nein)
 Fallstricke: Connector schreibt keine Binärdateien/Workflows; rubygems gesperrt (kein lokaler Jekyll-Build, deshalb live prüfen); große Dateien (Datenschutz ~50 KB) nur bei Bedarf pushen
 Top-3-Backlog nächster Lauf:
 1. Meta-Description für Datenschutz.html (Text liegt vor)
