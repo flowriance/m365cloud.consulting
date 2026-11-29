@@ -4,14 +4,16 @@ Neueste Version oben. Ältere Läufe je eine Zeile.
 
 ```
 LAUF 7 – 2026-11-29 – Design-Feinschliff (Auftrag Florian)
-PRs: #24 design-feinschliff gemergt; keine offenen PRs
-Erledigt (nur main.css, 28,7 -> 27,8 KB):
+PRs: #24 design-feinschliff, #25 abschluss-footer gemergt; keine offenen PRs
+Erledigt (#24 nur main.css; #25 main.css + Termin/Footer-Markup EN/DE):
 - Leistungs-Kacheln ohne Hover/Zeiger (wirkten klickbar); Raster mit gleich hohen Kacheln, Text volle Breite
 - Alle Abschnitte bündig an derselben linken Kante (Qualifikationen/Technologien vorher 10 px versetzt)
 - Berufserfahrung volle Inhaltsbreite statt 760 px zentriert; Karten-Schatten/Abstände wie übrige Karten
 - LinkedIn-Button ruhig wie CV-Button (vorher LinkedIn-Blau, konkurrierte mit dem einzigen Primär-Button)
 - Name im Hero exakt zentriert (vorher 40 px Rand rechts); Termin-Abschnitt linksbündig wie der Rest
 - Mobil: Inhalte linksbündig statt zentriert, Logo neben Titel, Firmenzeile kleiner als Rollentitel
+- #25: Termin-Abschnitt als leicht getöntes Abschluss-Panel (+ Verfügbarkeit, E-Mail-Alternative, Link teal-700 5,88:1);
+  Footer einzeilig: Name/Rolle/Ort links, E-Mail · LinkedIn · Datenschutz · Impressum rechts, mobil gestapelt
 Messwerte: /, /de/, Impressum, Datenschutz mobil + desktop 100/100/100/100, TBT 0 (Ausreißer = Messrauschen)
 check_rules 0/0; CSS valide; 390/1280 px ohne Querscroll
 Umfang: 6 Abschnitte, 3 Hero-Buttons (unverändert)
