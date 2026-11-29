@@ -3,40 +3,37 @@
 Neueste Version oben. Ältere Läufe je eine Zeile.
 
 ```
-LAUF 7 – 2026-11-29 – Design-Feinschliff (Auftrag Florian)
-PRs: #24 design-feinschliff, #25 abschluss-footer, #26 zertifikat-badges gemergt; keine offenen PRs
-Erledigt (#24 nur main.css; #25 main.css + Termin/Footer-Markup EN/DE):
-- Leistungs-Kacheln ohne Hover/Zeiger (wirkten klickbar); Raster mit gleich hohen Kacheln, Text volle Breite
-- Alle Abschnitte bündig an derselben linken Kante (Qualifikationen/Technologien vorher 10 px versetzt)
-- Berufserfahrung volle Inhaltsbreite statt 760 px zentriert; Karten-Schatten/Abstände wie übrige Karten
-- LinkedIn-Button ruhig wie CV-Button (vorher LinkedIn-Blau, konkurrierte mit dem einzigen Primär-Button)
-- Name im Hero exakt zentriert (vorher 40 px Rand rechts); Termin-Abschnitt linksbündig wie der Rest
-- Mobil: Inhalte linksbündig statt zentriert, Logo neben Titel, Firmenzeile kleiner als Rollentitel
-- #25: Termin-Abschnitt als leicht getöntes Abschluss-Panel (+ Verfügbarkeit, E-Mail-Alternative, Link teal-700 5,88:1);
-  Footer einzeilig: Name/Rolle/Ort links, E-Mail · LinkedIn · Datenschutz · Impressum rechts, mobil gestapelt
-- #26: offizielle Badges (Credly-PNG von Florian -> WebP 128 px, je ~6 KB, Assets/Pictures/Badges/) statt Jahreszahl;
-  abgelaufene in Graustufen + Hinweis "expired/abgelaufen" (4,94:1); Badges dekorativ (alt="")
-Messwerte: /, /de/, Impressum, Datenschutz mobil + desktop 100/100/100/100, TBT 0 (Ausreißer = Messrauschen)
-check_rules 0/0; CSS valide; 390/1280 px ohne Querscroll
-Umfang: 6 Abschnitte, 3 Hero-Buttons (unverändert)
+LAUF 8 – 2026-11-29 – Portfolio rund: Website = Lebenslauf (Auftrag Florian)
+PRs: #27 portfolio-rund gemergt; keine offenen PRs
+Erledigt (EN/DE):
+- Fakten an freigegebenen CV angeglichen: MHP "(Senior) Consultant Digital Workplace" (statt Specialist,
+  "Led the transformation" entfernt); B.Sc. Applied Computer Science / Angewandte Informatik; Exam 70-339
+- Erfahrung je Station 3-4 belegte Punkte aus CV (EnBW, BR inkl. Referenz "sehr gut" bis "gut" + Folgeauftrag, MHP)
+- Leistungs-Kacheln mit konkretem Beleg je Kachel ("zum Beispiel ...")
+- Abschnitt Qualifikationen/Technologien entfernt; Jahre als Zeile im Hero: 7+ Beratung (vorher 5+), 8+ IT-Entwicklung
+Messwerte: / und /de/ mobil + desktop 100/100/100/100, TBT 0; check_rules 0/0; HTML/CSS valide
+Umfang: 5 Abschnitte (vorher 6), 3 Hero-Buttons; Wörter über Falz EN 66/81
 Gilt weiter:
-- Nicht klickbare Elemente ohne Hover-Effekt; genau ein farbiger Primär-Button je Bildschirm
-- Alle Abschnitte gleiche Breite und linke Kante; Inhalte linksbündig (Ausnahme: Hero)
-- Zertifikats-Badges nur lokal (kein Credly-Einbau); abgelaufene grau mit Hinweis
-- Zertifikatsdaten nur aus Microsoft Learn; aktive zuerst; hasCredential nur gültige
+- Website-Fakten nur aus dem freigegebenen CV; jede CV-Änderung auch auf EN/DE nachziehen
+- Nicht klickbare Elemente ohne Hover; genau ein farbiger Primär-Button je Bildschirm
+- Alle Abschnitte gleiche Breite und Kante; linksbündig (Ausnahme: Hero)
+- Zertifikats-Badges lokal; abgelaufene grau mit Hinweis; Daten nur aus Microsoft Learn
 - Inline-CSS bleibt im <head>; interne Dateien nie ausliefern; Log bleibt im Repo
 - CV DE mit Foto/EN ohne; Calendly nur Link; keine Kundennamen; keine Telefonnummer
 Verworfen: Inline-CSS nach main.css; Calendly-Popup; Hover-Timeline; Sprachumleitung;
-  Hover-Effekt auf Info-Kacheln; LinkedIn-Markenblau im Hero
-Offene [NEED]: keine
+  Hover auf Info-Kacheln; LinkedIn-Markenblau; eigener Technologien-Abschnitt (zu allgemein)
+Offene [NEED]:
+- N19 Ungenutzte Logos (microsoft-logo.png/.webp, azure-logo.jfif/.webp) löschen? – Vorschlag
+Neue Fakten von Florian: Beratung 7+ Jahre (seit 10/2019)
 Fallstricke: Connector löscht keine Branches, schreibt keine Binärdateien; rubygems gesperrt;
-  große Dateien (main.css ~28 KB, Datenschutz ~38 KB) nur gebündelt pushen
+  große Dateien (main.css ~30 KB, Datenschutz ~38 KB) nur gebündelt pushen
 Backlog:
-1. Ab 09/2027: M365 Admin Expert zu "abgelaufen", aus hasCredential nehmen
+1. Ab 09/2027: M365 Admin Expert zu "abgelaufen" (Badge grau), aus hasCredential nehmen
 2. main.css aufräumen (doppelte Regeln, !important-Blöcke) – nur bei nächstem CSS-Anlass
 3. Sonst Ruhelauf; nächster Lauf nach neuen Fakten (Referenzen, Selbstständigkeit, USt-ID)
 ```
 
+LAUF 7 – 2026-11-29: Design-Feinschliff #24 (Kacheln ohne Hover, einheitliche Kante, LinkedIn ruhig); #25 Termin-Panel + Footer; #26 Zertifikats-Badges.
 LAUF 6 – 2026-11-29: Ruhelauf; #20/#21 Datenschutz gekürzt (TDDDG, Telefon/Formulare, Auswertung); #22 Zertifikate laut Microsoft Learn, neue CV-PDFs.
 LAUF 5 – 2026-11-29: #15 interne Dateien per exclude nicht ausgeliefert; #16 Impressum 1 H1; #18 Statistik-Satz gestrichen, Hilfsskripte gelöscht.
 LAUF 4 – 2026-11-28: #12 CV-Buttons auf neue PDFs, EnBW-Text (eSignature, ShareFlex); #13 altes Portfolio-PDF gelöscht, Jahre 5+/8+.
