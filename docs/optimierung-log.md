@@ -3,8 +3,8 @@
 Neueste Version oben. Ältere Läufe je eine Zeile.
 
 ```
-LAUF 6 – 2026-11-29 – Ruhelauf (Website unverändert)
-PRs: #19 Log (dieser Eintrag); keine offenen PRs; alte Branches von Florian gelöscht (N14 erledigt)
+LAUF 6 – 2026-11-29 – Ruhelauf Startseiten; Nachtrag Datenschutz (N15)
+PRs: #19 Log, #20 datenschutz-kuerzen gemergt; alte Branches von Florian gelöscht (N14 erledigt)
 Geprüft:
 - Repo = Live; check_rules 0 Fehler/0 Hinweise; Log/Tests 404; keine Cookies, kein Storage, kein Drittanbieter-Code
 - Lighthouse / und /de/: mobil 100/100/100/100, desktop 100/100/100/100, TBT 0 (einmal 27 ms Messrauschen, Wiederholung 0)
@@ -14,20 +14,21 @@ Rollen (1-10): Vermittler 9, IT-Leiter 7, SEO/KI 8, UX/A11y 9, Texter 7, Datensc
 Umfang: 6 Abschnitte, 3 Hero-Buttons (unverändert); Weglassen: Startseite nichts, Datenschutz ~12 KB unzutreffender Text (Vorschlag N15)
 Entscheidungen, die weiter gelten:
 - Inline-CSS (Skip-Link, Sprachlink, Footer) bleibt im <head>: kein Besuchernutzen, inline ist schneller
-- Datenschutz.html nur gesammelt in einem Push ändern (Meta-Description + N15)
 - Interne Dateien nie ausliefern; Log bleibt im Repo; CV DE mit Foto/EN ohne; Calendly nur Link
 - Keine Kundennamen ohne Freigabe; keine Telefonnummer; Zertifikate mit Gültigkeitszeitraum
 Verworfen: Inline-CSS nach main.css verschieben (s. o.); Calendly-Popup/Widget; Hover-Timeline;
   Sprachumleitung; Rechtstexte ohne Freigabe umschreiben
 Offene [NEED]:
 - N5 Zertifikate werden erneuert -> neue Gültigkeitsdaten von Florian abwarten
-- N15 Datenschutz: Cookie-Teil durch Kurztext (keine Cookies, § 25 TDDDG) ersetzen, Abschnitte Telefon und Online-Formulare streichen? – Vorschlag
+- N15 Datenschutz kürzen – Ja (Florian) -> #20: Cookie-Teil = Kurztext § 25 TDDDG, Telefon/Formulare raus,
+  Kommunikation nur E-Mail, Meta-Description; 49 -> 38 KB; Lighthouse 100/100/100/100
+- N16 Datenschutz/Webhosting: "Anonyme Auswertung des Zugriffsverhaltens" streichen (keine eigene Statistik, wie N12)? – Vorschlag
 Fallstricke: Connector kann keine Branches löschen und keine Binärdateien schreiben; rubygems gesperrt -> live prüfen;
-  Datenschutz.html ~50 KB nur gebündelt pushen
+  Datenschutz.html ~38 KB nur gebündelt pushen
 Top-3-Backlog nächster Lauf:
-1. Nach N15: Datenschutz.html kürzen + Meta-Description (ein Push)
-2. Nach N5: Zertifikatsdaten EN/DE, JSON-LD, CV
-3. Sonst Ruhelauf; nächster Lauf frühestens nach Antwort N15 oder neuer Zertifikatsbestätigung
+1. Nach N5: Zertifikatsdaten EN/DE, JSON-LD, CV
+2. OG-Bild 1200x630, falls Florian eines hochlädt
+3. Sonst Ruhelauf; nächster Lauf frühestens nach Zertifikatsbestätigung
 ```
 
 LAUF 5 – 2026-11-29: #15 interne Dateien per exclude nicht ausgeliefert; #16 Impressum 1 H1; #18 Statistik-Satz gestrichen, Hilfsskripte gelöscht.
