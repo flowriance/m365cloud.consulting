@@ -3,33 +3,34 @@
 Neueste Version oben. Ältere Läufe je eine Zeile.
 
 ```
-LAUF 5 – 2026-11-29
-PRs: #15 jekyll-exclude gemergt; #16 impressum-struktur gemergt (Auto-Merge)
-Erledigt:
-- _config.yml: exclude docs/, tests/, README.md, patch_datenschutz.py, wrap_legal.py; Titel "Florian Zimmermann" statt Octocat
-  -> live geprüft: Log, Tests und Skripte liefern 404; Seiten, Sitemap und CV-PDF 200
-- Impressum: genau 1 H1, Abschnitte als H2, Text in <p>, Meta-Description; Rechtstext unverändert; sitemap lastmod
-Messwerte: Startseiten unverändert (100/100/100/100); Impressum mobil 99/100/100/100 (SEO vorher 92)
-check_rules: 0 Fehler, 0 Hinweise (bisherige Warnung ist weg)
-Seitenumfang: 6 Abschnitte, 3 Hero-Buttons (unverändert)
+LAUF 6 – 2026-11-29 – Ruhelauf (Website unverändert)
+PRs: #19 Log (dieser Eintrag); keine offenen PRs; alte Branches von Florian gelöscht (N14 erledigt)
+Geprüft:
+- Repo = Live; check_rules 0 Fehler/0 Hinweise; Log/Tests 404; keine Cookies, kein Storage, kein Drittanbieter-Code
+- Lighthouse / und /de/: mobil 100/100/100/100, desktop 100/100/100/100, TBT 0 (einmal 27 ms Messrauschen, Wiederholung 0)
+- Layout 390/1280 px ohne Querscroll; Wörter über Falz EN 57/67
+Rollen (1-10): Vermittler 9, IT-Leiter 7, SEO/KI 8, UX/A11y 9, Texter 7, Datenschutz 8
+  Schwächen: IT-Leiter ohne belegbare Fallbeispiele (Fakten fehlen); Datenschutz.html veraltet (§ 15 TMG, Cookies, Telefon, Formulare)
+Umfang: 6 Abschnitte, 3 Hero-Buttons (unverändert); Weglassen: Startseite nichts, Datenschutz ~12 KB unzutreffender Text (Vorschlag N15)
 Entscheidungen, die weiter gelten:
-- Interne Dateien nie ausliefern; neue interne Ordner sofort in exclude aufnehmen
-- CV je Sprache: DE mit Foto, EN ohne; PDFs je 2 Seiten, Metadaten nur Florian Zimmermann
-- Calendly nur als Link (neuer Tab); Kundennamen nur mit Freigabe; Telefonnummer nirgends
-- Zertifikate mit Gültigkeitszeitraum; Timeline neueste zuerst; EN = x-default; EN/DE synchron
-Verworfen: Calendly-Popup/Widget; Hover-Timeline; Sprachumleitung; Rechtstexte inhaltlich selbst umschreiben
+- Inline-CSS (Skip-Link, Sprachlink, Footer) bleibt im <head>: kein Besuchernutzen, inline ist schneller
+- Datenschutz.html nur gesammelt in einem Push ändern (Meta-Description + N15)
+- Interne Dateien nie ausliefern; Log bleibt im Repo; CV DE mit Foto/EN ohne; Calendly nur Link
+- Keine Kundennamen ohne Freigabe; keine Telefonnummer; Zertifikate mit Gültigkeitszeitraum
+Verworfen: Inline-CSS nach main.css verschieben (s. o.); Calendly-Popup/Widget; Hover-Timeline;
+  Sprachumleitung; Rechtstexte ohne Freigabe umschreiben
 Offene [NEED]:
-- N5 Microsoft-Zertifikate: Florian erneuert sie -> nach Bestätigung Daten auf EN/DE, JSON-LD und CV anpassen
-- N14 Alte Branches löschen (Florian, GitHub-Oberfläche; Connector kann keine Branches löschen) – freigegeben
-Nachtrag 29.11. (#18): Impressum-Satz "statistische Auswertung" gestrichen (N12, Freigabe);
-  patch_datenschutz.py + wrap_legal.py gelöscht (N13, Freigabe); Log bleibt im öffentlichen Repo (N11: Nein)
-Fallstricke: Connector schreibt keine Binärdateien/Workflows; rubygems gesperrt (kein lokaler Jekyll-Build, deshalb live prüfen); große Dateien (Datenschutz ~50 KB) nur bei Bedarf pushen
+- N5 Zertifikate werden erneuert -> neue Gültigkeitsdaten von Florian abwarten
+- N15 Datenschutz: Cookie-Teil durch Kurztext (keine Cookies, § 25 TDDDG) ersetzen, Abschnitte Telefon und Online-Formulare streichen? – Vorschlag
+Fallstricke: Connector kann keine Branches löschen und keine Binärdateien schreiben; rubygems gesperrt -> live prüfen;
+  Datenschutz.html ~50 KB nur gebündelt pushen
 Top-3-Backlog nächster Lauf:
-1. Meta-Description für Datenschutz.html (Text liegt vor)
-2. Inline-CSS (Sprachlink, Footer) nach main.css
-3. OG-Bild 1200x630 (braucht Upload von Florian), sonst Ruhelauf
+1. Nach N15: Datenschutz.html kürzen + Meta-Description (ein Push)
+2. Nach N5: Zertifikatsdaten EN/DE, JSON-LD, CV
+3. Sonst Ruhelauf; nächster Lauf frühestens nach Antwort N15 oder neuer Zertifikatsbestätigung
 ```
 
+LAUF 5 – 2026-11-29: #15 interne Dateien per exclude nicht ausgeliefert; #16 Impressum 1 H1; #18 Statistik-Satz gestrichen, Hilfsskripte gelöscht.
 LAUF 4 – 2026-11-28: #12 CV-Buttons auf neue PDFs, EnBW-Text (eSignature, ShareFlex); #13 altes Portfolio-PDF gelöscht, Jahre 5+/8+.
 LAUF 3 – 2026-11-28: #10 Calendly als Link statt Popup (Flackern), Zertifikatsdaten laut Verlängerungen, CV DE/EN als Docs + PDFs.
 LAUF 2 – 2026-11-28: #8 Telefonnummer entfernt, Aufsichtsbehörde aktualisiert; #9 Zertifizierungen, PMP im Hero, neue Calendly-URL.
