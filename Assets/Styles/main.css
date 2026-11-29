@@ -982,28 +982,47 @@ ol.timeline li.timeline-current .description strong {
   color: var(--color-teal-600);
 }
 
-/* Footer */
+/* Footer: one quiet line (name left, links right), wraps on small screens */
 .footer {
   background-color: var(--color-surface);
   width: 100%;
-  display: inline-block;
+  display: block;
   border-top: 1px solid var(--color-border);
-  margin-top: var(--space-32);
+  margin-top: 48px;
   padding: var(--space-24) 0;
 }
 
-.footer a {
+.footer .footer-inner {
+  margin-top: 0 !important;
+  padding-top: 0 !important;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-8) var(--space-24);
+  font-size: var(--font-size-md);
   color: var(--color-text-secondary);
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4) var(--space-20);
+}
+
+.footer a {
+  display: inline-block;
+  padding: var(--space-2) 0;
+  color: var(--color-text-secondary);
+  text-decoration: underline;
+  text-decoration-color: transparent;
+  text-underline-offset: 3px;
   transition: color var(--duration-normal) var(--ease-standard);
 }
 
 .footer a:hover {
   color: var(--color-primary);
-  text-decoration: none;
-}
-
-.footer .container {
-  padding-bottom: 40px;
+  text-decoration-color: currentColor;
 }
 
 
@@ -1191,8 +1210,9 @@ ol.timeline li.timeline-current .description strong {
 
 /* Footer - Stack */
 @media screen and (max-width: 450px) {
-  .footer .container {
-    padding: 20px 15px !important;
+  .footer .footer-inner {
+    flex-direction: column;
+    align-items: flex-start;
   }
 }
 
@@ -1256,13 +1276,37 @@ ol.timeline li.timeline-current .description strong {
   color: var(--color-text-secondary);
 }
 
-/* Meeting section (Calendly loads only on click) */
+/* Meeting section: closing call to action in a lightly tinted panel */
+.cta-panel {
+  background-color: rgba(var(--color-teal-500-rgb), 0.05);
+  border: 1px solid rgba(var(--color-teal-500-rgb), 0.2);
+  border-radius: var(--radius-lg);
+  padding: var(--space-32);
+}
+.cta-panel .section-title {
+  margin-bottom: var(--space-8);
+}
+.cta-panel p {
+  max-width: 60ch;
+}
 #meeting .btn {
-  margin-top: var(--space-8);
+  margin: var(--space-8) 0;
 }
 .meeting-note {
   font-size: var(--font-size-sm);
   color: var(--color-text-secondary);
+  margin-bottom: 0;
+}
+/* Links on the tinted panel use the darker teal (5.88:1 instead of 4.24:1) */
+.meeting-note a {
+  color: var(--color-teal-700);
+  text-decoration: underline;
+  overflow-wrap: anywhere;
+}
+@media screen and (max-width: 450px) {
+  .cta-panel {
+    padding: var(--space-20);
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
