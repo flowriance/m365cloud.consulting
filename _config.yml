@@ -1,3 +1,11 @@
+# GitHub Pages / Jekyll settings
+# Internal files (run log, tests, helper scripts) are not published.
 theme: jekyll-theme-minimal
-title: Octocat's homepage
-description: Bookmark this to keep an eye on my project updates!
+title: Florian Zimmermann
+description: Freelance Microsoft 365 consultant based in Stuttgart, working across the DACH region.
+exclude:
+  - docs/
+  - tests/
+  - README.md
+  - patch_datenschutz.py
+  - wrap_legal.py
