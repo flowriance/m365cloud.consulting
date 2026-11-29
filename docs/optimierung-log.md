@@ -4,7 +4,7 @@ Neueste Version oben. Ältere Läufe je eine Zeile.
 
 ```
 LAUF 8 – 2026-11-29 – Portfolio rund: Website = Lebenslauf (Auftrag Florian)
-PRs: #27 portfolio-rund gemergt; keine offenen PRs
+PRs: #27 portfolio-rund, #28 logos-entfernen gemergt; keine offenen PRs
 Erledigt (EN/DE):
 - Fakten an freigegebenen CV angeglichen: MHP "(Senior) Consultant Digital Workplace" (statt Specialist,
   "Led the transformation" entfernt); B.Sc. Applied Computer Science / Angewandte Informatik; Exam 70-339
@@ -23,7 +23,7 @@ Gilt weiter:
 Verworfen: Inline-CSS nach main.css; Calendly-Popup; Hover-Timeline; Sprachumleitung;
   Hover auf Info-Kacheln; LinkedIn-Markenblau; eigener Technologien-Abschnitt (zu allgemein)
 Offene [NEED]:
-- N19 Ungenutzte Logos (microsoft-logo.png/.webp, azure-logo.jfif/.webp) löschen? – Vorschlag
+- N19 Ungenutzte Logos löschen – Ja (Florian) -> gelöscht (#28)
 Neue Fakten von Florian: Beratung 7+ Jahre (seit 10/2019)
 Fallstricke: Connector löscht keine Branches, schreibt keine Binärdateien; rubygems gesperrt;
   große Dateien (main.css ~30 KB, Datenschutz ~38 KB) nur gebündelt pushen
