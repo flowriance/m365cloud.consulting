@@ -4,7 +4,7 @@ Neueste Version oben. Ältere Läufe je eine Zeile.
 
 ```
 LAUF 6 – 2026-11-29 – Ruhelauf Startseiten; Nachtrag Datenschutz (N15)
-PRs: #19 Log, #20 datenschutz-kuerzen gemergt; alte Branches von Florian gelöscht (N14 erledigt)
+PRs: #19 Log, #20 datenschutz-kuerzen, #21 datenschutz-n16 gemergt; alte Branches von Florian gelöscht (N14 erledigt)
 Geprüft:
 - Repo = Live; check_rules 0 Fehler/0 Hinweise; Log/Tests 404; keine Cookies, kein Storage, kein Drittanbieter-Code
 - Lighthouse / und /de/: mobil 100/100/100/100, desktop 100/100/100/100, TBT 0 (einmal 27 ms Messrauschen, Wiederholung 0)
@@ -22,7 +22,7 @@ Offene [NEED]:
 - N5 Zertifikate werden erneuert -> neue Gültigkeitsdaten von Florian abwarten
 - N15 Datenschutz kürzen – Ja (Florian) -> #20: Cookie-Teil = Kurztext § 25 TDDDG, Telefon/Formulare raus,
   Kommunikation nur E-Mail, Meta-Description; 49 -> 38 KB; Lighthouse 100/100/100/100
-- N16 Datenschutz/Webhosting: "Anonyme Auswertung des Zugriffsverhaltens" streichen (keine eigene Statistik, wie N12)? – Vorschlag
+- N16 Webhosting-Punkt "Anonyme Auswertung des Zugriffsverhaltens" – Ja (Florian) -> gestrichen (#21)
 Fallstricke: Connector kann keine Branches löschen und keine Binärdateien schreiben; rubygems gesperrt -> live prüfen;
   Datenschutz.html ~38 KB nur gebündelt pushen
 Top-3-Backlog nächster Lauf:
