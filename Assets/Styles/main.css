@@ -886,6 +886,19 @@ h1.name {
   text-align: left;
 }
 
+/* Service icons: decorative line icons, same style as the button icons */
+.icon.card-icon {
+  display: block;
+  width: 40px;
+  height: 40px;
+  padding: 9px;
+  margin-bottom: var(--space-12);
+  border-radius: var(--radius-md);
+  background-color: rgba(var(--color-teal-500-rgb), 0.08);
+  color: var(--color-teal-600);
+  stroke-width: 1.75;
+}
+
 .skill-meta h3 {
   font-size: var(--font-size-xl);
   font-weight: var(--font-weight-bold);
