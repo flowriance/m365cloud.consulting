@@ -3,35 +3,34 @@
 Neueste Version oben. Ältere Läufe je eine Zeile.
 
 ```
-LAUF 4 – 2026-11-28
-PRs: #12 cv-enbw gemergt; #13 aufraeumen-jahre gemergt (Auto-Merge)
+LAUF 5 – 2026-11-29
+PRs: #15 jekyll-exclude gemergt; #16 impressum-struktur gemergt (Auto-Merge)
 Erledigt:
-- EN-Button "Download CV (PDF)" -> Florian-Zimmermann-CV-EN.pdf; DE-Button "Lebenslauf (PDF)" -> Florian-Zimmermann-Lebenslauf-DE.pdf
-- EnBW-Text (EN/DE) korrigiert: Betrieb eSignature-Service (Adobe Sign, D-Trust sign-me), ShareFlex-Einführung, Abstimmung mit Portal Systems
-- JSON-LD knowsAbout: ShareFlex
-- Altes "Florian Zimmermann - Portfolio EN.pdf" gelöscht (Freigabe Florian)
-- Qualifikationen: + 5 Jahre Beratung, + 8 Jahre IT-Entwicklung (Florian bestätigt)
-Messwerte lokal (Lighthouse 12.8.2): mobil 100/100/100/100, desktop 100/100/100/100, TBT 0, CLS 0
+- _config.yml: exclude docs/, tests/, README.md, patch_datenschutz.py, wrap_legal.py; Titel "Florian Zimmermann" statt Octocat
+  -> live geprüft: Log, Tests und Skripte liefern 404; Seiten, Sitemap und CV-PDF 200
+- Impressum: genau 1 H1, Abschnitte als H2, Text in <p>, Meta-Description; Rechtstext unverändert; sitemap lastmod
+Messwerte: Startseiten unverändert (100/100/100/100); Impressum mobil 99/100/100/100 (SEO vorher 92)
+check_rules: 0 Fehler, 0 Hinweise (bisherige Warnung ist weg)
 Seitenumfang: 6 Abschnitte, 3 Hero-Buttons (unverändert)
 Entscheidungen, die weiter gelten:
-- CV je Sprache: DE mit Foto, EN ohne Foto; PDFs je 2 Seiten, Metadaten Autor/Creator/Producer = Florian Zimmermann, keine Werkzeugspuren
-- Docs-CV = Langfassung, PDF = 2-Seiten-Fassung
-- Calendly nur als Link (neuer Tab), kein Popup, kein Skript
-- Kundennamen nur mit Freigabe (Hausgerätehersteller anonym)
-- Zertifikate ehrlich mit Gültigkeitszeitraum; Telefonnummer nirgends veröffentlichen
-- Timeline vertikal, neueste zuerst; Sprachlink statt Weiche; EN = x-default; EN/DE synchron
-Verworfen: Calendly-Popup/Inline-Widget; Hover-Timeline; Sprachumleitung; abgelaufene Zertifikate ohne Datum
+- Interne Dateien nie ausliefern; neue interne Ordner sofort in exclude aufnehmen
+- CV je Sprache: DE mit Foto, EN ohne; PDFs je 2 Seiten, Metadaten nur Florian Zimmermann
+- Calendly nur als Link (neuer Tab); Kundennamen nur mit Freigabe; Telefonnummer nirgends
+- Zertifikate mit Gültigkeitszeitraum; Timeline neueste zuerst; EN = x-default; EN/DE synchron
+Verworfen: Calendly-Popup/Widget; Hover-Timeline; Sprachumleitung; Rechtstexte inhaltlich selbst umschreiben
 Offene [NEED]:
 - N5 Microsoft-Zertifikate erneuern? – offen
-- N10 CV.odp im Repo-Root (alte CV-Vorlage, nicht verlinkt; alter Name nur in den Metadaten, keine Telefonnummer) entfernen? – Vorschlag
-Neue Fakten von Florian (Lauf 3/4): EnBW = Betrieb eSignature (Adobe Sign + D-Trust sign-me), Einführung ShareFlex (Portal Systems); BR nur M365; MHP-Intranetprojekt bei Hausgerätehersteller (Name nicht nennen); Englisch verhandlungssicher; 5+ Jahre Beratung, 8+ Jahre IT-Entwicklung
-Fallstricke: Connector schreibt keine Binärdateien/Workflows (PDF lädt Florian hoch); Calendly aus Arbeitsumgebung gesperrt
+- N11 Repo öffentlich? Falls ja, ist der Log auf github.com weiter lesbar – Repo privat schalten oder Log auslagern?
+- N12 Impressum-Satz "Zugriffsdaten ... zu statistischen Zwecken ausgewertet" stimmt bei GitHub Pages nicht (keine eigene Statistik) – Streichung prüfen lassen
+- N13 patch_datenschutz.py, wrap_legal.py und alte gemergte Remote-Branches löschen? – Vorschlag
+Fallstricke: Connector schreibt keine Binärdateien/Workflows; rubygems gesperrt (kein lokaler Jekyll-Build, deshalb live prüfen); große Dateien (Datenschutz ~50 KB) nur bei Bedarf pushen
 Top-3-Backlog nächster Lauf:
-1. Inline-CSS (Sprachlink, Footer) nach main.css; Impressum 5x H1 ordnen
-2. OG-Bild 1200x630 (EN/DE)
-3. Danach Ruhelauf
+1. Meta-Description für Datenschutz.html (Text liegt vor)
+2. Inline-CSS (Sprachlink, Footer) nach main.css
+3. OG-Bild 1200x630 (braucht Upload von Florian), sonst Ruhelauf
 ```
 
+LAUF 4 – 2026-11-28: #12 CV-Buttons auf neue PDFs, EnBW-Text (eSignature, ShareFlex); #13 altes Portfolio-PDF gelöscht, Jahre 5+/8+.
 LAUF 3 – 2026-11-28: #10 Calendly als Link statt Popup (Flackern), Zertifikatsdaten laut Verlängerungen, CV DE/EN als Docs + PDFs.
 LAUF 2 – 2026-11-28: #8 Telefonnummer entfernt, Aufsichtsbehörde aktualisiert; #9 Zertifizierungen, PMP im Hero, neue Calendly-URL.
 LAUF 1 – 2026-11-28: #6 Timeline vertikal/neueste zuerst, Entra ID; #7 /de/ mit hreflang, Sprachlink, Footer-Überlauf 360 px behoben. Lighthouse 100/100/100/100.
