@@ -4,15 +4,18 @@ Neueste Version oben. Ältere Läufe je eine Zeile.
 
 ```
 LAUF 8 – 2026-11-29 – Portfolio rund: Website = Lebenslauf (Auftrag Florian)
-PRs: #27 portfolio-rund, #28 logos-entfernen gemergt; keine offenen PRs
+PRs: #27 portfolio-rund, #28 logos-entfernen, #29 icons-vorschaubild gemergt; keine offenen PRs
 Erledigt (EN/DE):
 - Fakten an freigegebenen CV angeglichen: MHP "(Senior) Consultant Digital Workplace" (statt Specialist,
   "Led the transformation" entfernt); B.Sc. Applied Computer Science / Angewandte Informatik; Exam 70-339
 - Erfahrung je Station 3-4 belegte Punkte aus CV (EnBW, BR inkl. Referenz "sehr gut" bis "gut" + Folgeauftrag, MHP)
 - Leistungs-Kacheln mit konkretem Beleg je Kachel ("zum Beispiel ...")
 - Abschnitt Qualifikationen/Technologien entfernt; Jahre als Zeile im Hero: 7+ Beratung (vorher 5+), 8+ IT-Entwicklung
+- #29: Linien-Icons (Inline-SVG, Türkis auf getönter Kachel) in den 6 Leistungs-Kacheln; Vorschaubild für geteilte
+  Links 1200x630 EN/DE (JPG ~60 KB, Assets/Pictures/Social/), og:image:* + twitter summary_large_image
 Messwerte: / und /de/ mobil + desktop 100/100/100/100, TBT 0; check_rules 0/0; HTML/CSS valide
 Umfang: 5 Abschnitte (vorher 6), 3 Hero-Buttons; Wörter über Falz EN 66/81
+Vorschaubild bei Textänderung (z. B. Verfügbarkeit) neu erzeugen; Florian lädt die JPGs hoch
 Gilt weiter:
 - Website-Fakten nur aus dem freigegebenen CV; jede CV-Änderung auch auf EN/DE nachziehen
 - Nicht klickbare Elemente ohne Hover; genau ein farbiger Primär-Button je Bildschirm
@@ -21,7 +24,8 @@ Gilt weiter:
 - Inline-CSS bleibt im <head>; interne Dateien nie ausliefern; Log bleibt im Repo
 - CV DE mit Foto/EN ohne; Calendly nur Link; keine Kundennamen; keine Telefonnummer
 Verworfen: Inline-CSS nach main.css; Calendly-Popup; Hover-Timeline; Sprachumleitung;
-  Hover auf Info-Kacheln; LinkedIn-Markenblau; eigener Technologien-Abschnitt (zu allgemein)
+  Hover auf Info-Kacheln; LinkedIn-Markenblau; eigener Technologien-Abschnitt (zu allgemein);
+  Firmenlogos (fremde Marken), Icons an Überschriften/Stichpunkten, Stockfotos
 Offene [NEED]:
 - N19 Ungenutzte Logos löschen – Ja (Florian) -> gelöscht (#28)
 Neue Fakten von Florian: Beratung 7+ Jahre (seit 10/2019)
